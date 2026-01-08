@@ -1,0 +1,19 @@
+# Build outputs
+build/
+zig-out/
+zig-cache/
+.zig-cache/
+
+# macOS
+.DS_Store
+*.xcodeproj
+*.xcworkspace
+DerivedData/
+
+# IDE
+.vscode/
+.idea/
+
+# Temporary
+*.tmp
+*.log

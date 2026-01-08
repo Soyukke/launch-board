@@ -1,0 +1,11 @@
+.{
+    .name = .launch_board,
+    .version = "0.1.0",
+    .fingerprint = 0xc6877956d503e59a,
+    .minimum_zig_version = "0.14.0",
+    .paths = .{
+        "build.zig",
+        "build.zig.zon",
+        "src",
+    },
+}
